@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Government Awareness Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+ <script src="script.js"></script>
+<body>
+
+    <header>
+        <img src="images/banner.jpg" alt="Banner" class="banner">
+
+        <div class="header-text">
+          <h1 id="title">Awareness and Usage of E-Government Services</h1>
+          <p id="subtitle">A Project on Digital Governance and Public Awareness</p>
+            
+          <select id="language" onchange="changeLanguage()">
+             <option value="en">English</option>
+             <option value="hi">Hindi</option>
+             <option value="te">Telugu</option>
+           </select>
+
+        </div>
+    </header>
+
+    <nav>
+        <a href="#Home" id="navHome">Home</a>
+        <a href="#Main Aim" id="navMain Aim">Main Aim</a>
+        <a href="#about" id="navAbout">About</a>
+        <a href="#awareness" id="navAwareness">Awareness</a>
+    </nav>
+
+    <section id="Home">
+        <h2 id="homeHeading">Home</h2>
+
+        <p id="homePara1">
+            E-Government refers to the use of information and communication
+            technologies by government organizations to provide services,
+            share information, and interact with citizens online.
+        </p>
+
+        
+    </section>
+    <section id="gallery">
+        
+     <h2>Digital India Services</h2>
+
+        <div class="slider">
+            <div class="slide-track">
+
+                <img src="images/20250404112835_Aadhaar-card-generated-using-AI.jpg" alt="Aadhaar">
+                <img src="images/passport.jpg" alt="Digital India">
+                <img src="images/PAN.jpg" alt="Online Services">
+                <img src="images/powerbill.jpg" alt="Government Portal">
+                <img src="images/landrecords.jpg" alt="E-Government">
+
+                <!-- Duplicate images for smooth infinite scrolling -->
+                <img src="images/20250404112835_Aadhaar-card-generated-using-AI.jpg" alt="Aadhaar">
+                <img src="images/passport.jpg" alt="Digital India">
+                <img src="images/PAN.jpg" alt="Online Services">
+                <img src="images/powerbill.jpg" alt="Government Portal">
+                <img src="images/landrecords.jpg" alt="E-Government">
+
+            </div>
+        </div>
+    </section>
+
+    <section id="Main Aim">
+        <h2 id="objHeading">Main Aim of the Study</h2>
+
+        <ul>
+            <li id="obj1">To understand the concept of e-government services.</li>
+            <li id="obj2">To create awareness among citizens about digital services.</li>
+            <li id="obj3">To identify the benefits of online government platforms.</li>
+            <li id="obj4">To encourage people to use government services online.</li>
+            <li id="obj5">To promote transparency and efficiency in governance.</li>
+        </ul>
+    </section>
+    
+
+    <section id="about">
+        <h2 id="aboutHeading">About E-Government Services</h2>
+        <p id="aboutText">Click on any service below to view details:</p>
+
+         <div class="cards">
+
+          <div class="card" id="cardAadhaar" onclick="showService('aadhaar')">
+              Aadhaar Services
+           </div>
+
+           <div class="card" id="cardPan" onclick="showService('pan')">
+              PAN Card Services
+            </div>
+
+            <div class="card" id="cardPassport"  onclick="showService('passport')">
+               Passport Services
+            </div>
+
+            <div class="card" id="cardBill" onclick="showService('bill')">
+                Online Bill Payments
+            </div>
+
+            <div class="card" id="cardCert" onclick="showService('cert')">
+                 Government Certificates
+           </div>
+ 
+            <div class="card" id="cardTax" onclick="showService('tax')">
+                Online Tax Filing
+            </div>
+
+            <div class="card" id="cardLand" onclick="showService('land')">
+               Digital Land Records
+            </div>
+         </div>
+    
+    </section>
+    <section id="serviceDetails">
+
+      <h2 id="serviceHeading">Service Details</h2>
+
+       <div id="output">
+            <p id="serviceText">Click a service above to view details here.</p>
+      </div>
+
+    </section>
+
+    <section id="awareness">
+        <h2 id="awarenessHeading">Awareness Section</h2>
+
+        <h3 id="benefitsHeading">Benefits of E-Government Services</h3>
+
+        <ul>
+            <li id="benefit1">24/7 Access to Services</li>
+            <li id="benefit2">Reduced Paperwork</li>
+            <li id="benefit3">Time Saving</li>
+            <li id="benefit4">Greater Transparency</li>
+            <li id="benefit5">Quick Processing of Applications</li>
+            <li id="benefit6">Improved Citizen Satisfaction</li>
+        </ul>
+
+        <h3 id="securityHeading">Security Tips</h3>
+
+        <ul>
+            <li id="security1">Use strong passwords.</li>
+            <li id="security2">Do not share OTPs with anyone.</li>
+            <li id="security3">Use official government websites only.</li>
+            <li id="security4">Keep your devices updated.</li>
+            <li id="security5">Avoid using public Wi-Fi for sensitive transactions.</li>
+        </ul>
+
+        <h3 id="accessHeading">How to Access Services Online</h3>
+
+        <ol>
+            <li id="access1">Visit the official government portal.</li>
+            <li id="access2">Create an account if required.</li>
+            <li id="access3">Log in securely.</li>
+            <li id="access4">Select the desired service.</li>
+            <li id="access5">Submit documents and application details.</li>
+            <li id="access6">Track the application status online.</li>
+        </ol>
+
+    </section>
+
+    
+
+   <section id="feedback">
+      <h2 id="feedbackHeading">Feedback</h2>
+        <form action="https://www.saveform.io/api/submit/f5f68de7-e1b7-42d1-bb24-38c58b20ef46" method="POST">
+
+            <input
+                id="nameInput"
+                name="name"
+                type="text"
+                placeholder="Your Name"
+                required
+            ><br><br>
+
+            <input
+                id="emailInput"
+                name="email"
+                type="email"
+                placeholder="Your Email"
+                required
+            ><br><br>
+
+            <textarea
+                id="feedbackInput"
+                name="feedback"
+                placeholder="Your Feedback"
+                required
+            ></textarea><br><br>
+
+            <button id="submitBtn" type="submit">Submit</button>
+
+        </form>
+      
+    </section>
+
+    <footer>
+        <p>© 2025 E-Government Awareness Project</p>
+    </footer>
+    <script src="script.js"></script>
+    <section id="portals">
+       <h2>Useful Government Portals</h2>
+       <h2>please click on the reqired service portal</h2>
+       <p>please use this websites only because of few fraud links may cause you lose your valueable data</p>
+
+        <ul>
+            <li><a href="https://uidai.gov.in" target="_blank">UIDAI (Aadhaar)</a></li>
+            <li><a href="https://www.passportindia.gov.in" target="_blank">Passport Seva</a></li>
+            <li><a href="https://www.incometax.gov.in" target="_blank">Income Tax Portal</a></li>
+            <li><a href="https://www.digilocker.gov.in" target="_blank">DigiLocker</a></li>
+            <li><a href="https://web.umang.gov.in" target="_blank">UMANG</a></li>
+            <li><a href="https://services.india.gov.in" target="_blank">National Government Services Portal</a></li>
+        </ul>
+    </section>
+</body>
+
+</html>
